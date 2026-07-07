@@ -1,0 +1,9 @@
+{
+  "Images": ["jpg", "jpeg", "png", "gif", "bmp", "svg", "webp", "heic", "tiff"],
+  "Documents": ["pdf", "doc", "docx", "txt", "md", "odt", "rtf", "csv", "xlsx", "pptx"],
+  "Videos": ["mp4", "mov", "avi", "mkv", "webm", "flv", "wmv"],
+  "Audio": ["mp3", "wav", "flac", "aac", "ogg", "m4a"],
+  "Archives": ["zip", "rar", "7z", "tar", "gz", "bz2"],
+  "Code": ["py", "js", "html", "css", "java", "c", "cpp", "json", "sh", "ipynb"],
+  "Installers": ["exe", "msi", "dmg", "deb", "apk"]
+}
